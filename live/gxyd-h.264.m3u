@@ -98,9 +98,9 @@ http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226383/index.m3u8?service
 #EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://raw.githubusercontent.com/johly1209/gxyd/main/live/BenchMark/河南卫视.png",河南卫视
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225806/index.m3u8?servicetype=1
 #EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/johly1209/gxyd/main/live/BenchMark/山西卫视.png",山西卫视
-http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226398/index.m3u8?servicetype=1
-#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/johly1209/gxyd/main/live/BenchMark/山西卫视.png",山西卫视
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221225785/index.m3u8?servicetype=1
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://raw.githubusercontent.com/johly1209/gxyd/main/live/BenchMark/山西卫视.png",山西卫视
+http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226398/index.m3u8?servicetype=1
 #EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/johly1209/gxyd/main/live/BenchMark/陕西卫视.png",陕西卫视
 http://cdnrrs.gx.chinamobile.com/PLTV/77777777/224/3221226400/index.m3u8?servicetype=1
 #EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://raw.githubusercontent.com/johly1209/gxyd/main/live/BenchMark/陕西卫视.png",陕西卫视
